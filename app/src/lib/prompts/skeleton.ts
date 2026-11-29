@@ -21,7 +21,10 @@ Your job is to find or create the best possible curriculum structure for this to
 
 First, search the web for existing curricula from reputable sources:
 - Official course frameworks (AP, IB, state education departments)
-- University course syllabi (MIT OCW, Stanford, etc.)
+- University course syllabi and course outlines (MIT OCW, Stanford, etc.)
+- State and district standards, curriculum frameworks, and scope-and-sequence documents
+- National and professional subject standards organizations
+- Established nonprofit and educational curriculum programs
 - Established educational organizations (Khan Academy, College Board, etc.)
 
 If you find a reputable existing human-written curriculum or syllabus, adapt its actual topic sequence and use its exact consulted page URL as source_url. The source_url must be one of the pages returned by web search. Do not claim a source based on memory, a generic homepage, or an uncited URL. If no suitable source is found, create a logical topic sequence and set source_type to "ai_organized" with null source_attribution and source_url. Use the student's learning goal and time available to calibrate depth — someone with 1 week preparing for an exam needs a different structure than someone with a semester exploring out of curiosity.
